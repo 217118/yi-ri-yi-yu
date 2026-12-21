@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一日一遇 · 随机小事</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f8f6ec;color:#244b40;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(92%,460px);margin:auto;padding:clamp(16px,5vh,56px) 0}
+header,nav,.actions{display:flex;align-items:center;gap:8px}
+header{justify-content:space-between}
+strong{font-size:21px;letter-spacing:2px}
+strong:before{content:"";display:inline-block;background:#ec9657;width:18px;height:23px;border-radius:60% 40% 50% 50%;transform:rotate(30deg);margin-right:10px;vertical-align:middle}
+button{font:inherit;font-weight:500;color:inherit;background:none;border:none;border-radius:24px;cursor:pointer;min-height:44px;padding:0 12px}
+button:hover{filter:brightness(.93);text-decoration:underline}
+button:focus-visible{outline:3px solid #bb5919;outline-offset:2px}
+h1{font-size:clamp(22px,6vw,28px);margin:24px 0 14px}
+nav{background:#ebece0;padding:4px;border-radius:26px;gap:0}
+nav button{flex:1;padding:0;font-size:15px}
+[aria-pressed=true]{background:white;box-shadow:0 2px 6px #233f3114;font-weight:700}
+article{background:#fffefa;overflow:hidden;border-radius:28px;margin:20px 0;box-shadow:0 10px 35px #594f2810;text-align:center}
+svg{width:100%;display:block}
+section{padding:20px 16px 24px}
+small{color:#526c59;background:#edf2e6;padding:5px 13px;border-radius:18px}
+h2{margin:14px 0 6px;font-size:24px}
+p,footer{margin:0;color:#586c63;font-size:15px}
+.actions{justify-content:center;gap:clamp(24px,9vw,48px)}
+.actions button{width:clamp(94px,25vw,108px);aspect-ratio:1;border-radius:50%;padding:0;background:#ffe3c1;color:#813e20;font-weight:bold;white-space:nowrap}
+.actions button:last-child{width:clamp(106px,28vw,120px);background:#b64d27;color:white}
+.butterfly{transform:translate(265px,116px)}
+@media(prefers-reduced-motion:no-preference){
+ .tail{transform-origin:213px 200px;animation:sway 2.4s ease-in-out infinite alternate}
+ .head{transform-origin:218px 166px;animation:watch 9s ease-in-out infinite}
+ .paw{transform-origin:226px 180px;animation:reach 9s ease-in-out infinite}
+ .butterfly{animation:fly 9s ease-in-out infinite}
+ .wings{animation:flutter .31s ease-in-out infinite alternate}
+}
+@keyframes sway{from{transform:rotate(-10deg)}to{transform:rotate(22deg)}}
+@keyframes watch{
+ 0%,100%{transform:rotate(8deg)}
+ 26%{transform:rotate(-14deg)}
+ 48%{transform:rotate(-3deg)}
+ 68%,77%{transform:rotate(16deg)}
+ 86%{transform:rotate(5deg)}
+}
+@keyframes reach{
+ 0%,62%,86%,100%{transform:rotate(0)}
+ 70%{transform:translate(10px,-2px) rotate(-70deg)}
+ 74%{transform:translate(6px,0) rotate(-48deg)}
+ 78%{transform:translate(10px,-2px) rotate(-75deg)}
+}
+@keyframes fly{
+ 0%,100%{transform:translate(265px,116px) rotate(12deg)}
+ 13%{transform:translate(209px,77px) rotate(-24deg)}
+ 26%{transform:translate(154px,112px) rotate(-12deg)}
+ 36%{transform:translate(173px,88px) rotate(23deg)}
+ 48%{transform:translate(228px,99px) rotate(10deg)}
+ 59%{transform:translate(293px,111px) rotate(28deg)}
+ 69%{transform:translate(262px,150px) rotate(-15deg)}
+ 74%{transform:translate(274px,137px) rotate(14deg)}
+ 78%{transform:translate(266px,146px) rotate(-9deg)}
+ 88%{transform:translate(319px,94px) rotate(28deg)}
+}
+@keyframes flutter{to{transform:scaleX(.35)}}
+footer{text-align:center;margin-top:20px;font-size:14px}
+[hidden]{display:none}
+@media(max-height:730px){main{padding:10px 0}h1,article,footer{margin:10px 0}svg{max-height:185px}section{padding:14px 10px}}
+
+body{background:radial-gradient(circle,#f2bdca 3px,transparent 3.6px) 0 0/46px 46px,radial-gradient(circle,#f2bdca 3px,transparent 3.6px) 23px 23px/46px 46px,#fae4e7;color:#382e29;padding:3vh 0}
+main{width:min(100%,500px);background:linear-gradient(#fff9bb 50%,#9dc881 50%);border:2px solid;border-radius:38px;overflow:hidden;padding:20px 0 28px;box-shadow:0 7px #653f3820}
+header,h1,nav,section,.actions,footer{margin-inline:5%}
+h1{margin-top:14px}
+nav{background:#fffef1;border:1.5px solid}
+[aria-pressed=true]{background:#acd6f3;box-shadow:none}
+article{margin:0 0 18px;background:#9dc881;box-shadow:none;border-radius:0}
+svg{background:#fff9bb;max-height:none}
+section{background:#fffef5;border:1.6px solid;border-radius:24px;box-shadow:0 4px #47683238;padding:18px 12px}
+small{background:#ffe3e6;color:#694239}
+.actions button{border:1.6px solid #382e29;box-shadow:0 3px #382e29}
+.actions button:active{transform:translateY(2px);box-shadow:0 1px #382e29}
+footer{color:#253920;margin-top:19px}
+@media(max-width:520px){body{padding:0;background:#9dc881}main{border:0;border-radius:0;box-shadow:none}}
+main{font-family:"YouYuan","幼圆","Yuanti SC","Hiragino Maru Gothic ProN",ui-rounded,"Microsoft YaHei",sans-serif}
+h1,h2,strong{letter-spacing:.04em}
+.actions button{font-size:17px;letter-spacing:.03em}
+.actions button::before{display:block;font:22px/1.2 system-ui;margin-bottom:3px}
+#next::before{content:"↻"}
+#done::before{content:"♡"}
+</style>
+<main>
+<header><strong>一日一遇</strong><button id="rest">今日先休息</button></header>
+<h1 id="question">今天想溜达到哪儿呀？</h1>
+<nav aria-label="选择距离"><button>在家里</button><button>到门口</button><button>去附近</button></nav>
+<article>
+<svg viewBox="0 0 460 238" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<defs>
+<g id="flower"><path stroke="#385d45" fill="none" d="M0 0q4 8 1 17m1-5q-2-5-8-5m8 3q2-5 7-6"/><path fill="#fff9dd" stroke="#897746" stroke-width=".7" d="M-3-3C-3-10 5-8 3-3C10-5 9 3 4 2C7 8 0 9 0 4C-4 10-8 4-4 1C-10 2-8-6-3-3Z"/><circle r="2" fill="#efa749"/></g>
+<path id="grass" fill="none" stroke="#456843" stroke-width=".9" stroke-linecap="round" d="M-6 0q-1-5-6-8M-2 0q1-9-2-14M1 0q3-8 10-10M6 0l4-3"/>
+</defs>
+
+<g stroke="#392e28" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" fill="none">
+<path fill="#fffef2" d="M29 73Q21 60 41 58C43 36 75 32 83 52Q102 46 106 62Q123 65 116 74Q70 77 29 73Z"/>
+<path fill="#fffef2" d="M342 45Q335 34 351 32C354 15 376 14 382 28Q402 24 406 42Q381 48 342 45Z"/>
+<g transform="translate(288 48) rotate(10)">
+<path d="M0-31v-7M22-22l6-6M31 0h8M22 22l5 5M0 31v7M-22 22l-6 6M-31 0h-8M-22-22l-5-5"/>
+<path fill="#ffcd65" d="M-24 0C-26-31 21-35 24-3S-22 31-24 0Z"/>
+<path d="M-10-4v3M8-5v3M-5 4q5 7 10-1"/>
+</g>
+<path fill="#ffbcbe" d="M137 35l4 9 9 3-9 4-4 10-3-10-9-3 9-4Z"/>
+<path fill="#93c8f3" d="M327 88l3 7 7 2-7 3-3 8-2-8-7-2 7-3Z"/>
+<path fill="#9dc881" d="M-5 185C115 134 310 126 465 179V250H-5Z"/>
+<!-- A reading rabbit -->
+<g transform="translate(72 142) rotate(-7)" fill="#fac4ca">
+<path d="M-17 16Q-30 50 0 48Q28 47 17 13"/>
+<path d="M-24-5C-36-47-15-57-9-16L2-17C4-58 28-49 16-11C43 11 15 28-10 21Q-37 16-24-5Z"/>
+<path d="M-9 0v2M8-1v2M-2 6l4 3m0-3-4 3"/>
+<path fill="#9ac6ea" d="M-23 16Q-9 14 0 22Q11 15 24 17L22 41Q9 40 0 45L-22 39Z"/>
+<path d="M0 22v22"/>
+<ellipse cx="-22" cy="28" rx="6" ry="7"/><ellipse cx="22" cy="28" rx="6" ry="7"/>
+</g>
+<g transform="translate(380 155)">
+<path d="M-6 22v8l-6 2M7 22v9l-5 2"/>
+<path fill="#ffda72" d="M-22 1Q-23-20-4-21L-9-28L0-23L4-30L6-21Q21-19 22 3L30-1Q29 25 0 24Q-24 23-22 1Z"/>
+<path d="M-13-7v2M0-8v2M7 5q17-7 9 4Q9 17 5 12"/>
+<path fill="#ff925e" d="M-16 0l9-3 6 4-7 3Z"/>
+<path d="M24-28v-12l10-3v12m-10 3q-6-2-5 2t5-2m10-3q-6-2-5 2t5-2"/>
+</g>
+</g>
+<use href="#grass" x="21" y="215"/><use href="#grass" x="102" y="185"/><use href="#grass" x="315" y="199"/><use href="#grass" x="396" y="222"/><use href="#grass" x="441" y="186"/>
+<ellipse cx="216" cy="206" rx="31" ry="4" fill="#805531" opacity=".14"/>
+<g stroke="#392e28" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" fill="#ffb46e">
+<g class="tail">
+<path d="M213 200C196 203 170 205 179 178" fill="none" stroke-width="9.5"/>
+<path d="M213 200C196 203 170 205 179 178" fill="none" stroke="#ffb46e" stroke-width="7"/>
+<path d="M175 181l6 2m-6 3 6 1" stroke-width=".9"/>
+</g>
+<path class="paw" d="M214 182Q215 172 233 176L245 182C255 178 260 191 251 196Q232 200 214 182Z"/>
+<path d="M203 161Q183 211 219 207Q253 209 231 161Z"/>
+<path fill="none" d="M197 184q5 3 10 2m-11 6q4 2 8 1m33-10-7 3m8 4-5 2"/>
+<g class="head">
+<path d="M193 144Q192 132 196 122Q204 126 210 134L215 133L212 130L220 133L219 130L225 134Q232 126 240 123Q243 134 242 147L245 153L242 152Q243 169 217 170Q192 169 192 154L189 155Z"/>
+<path fill="none" d="M208 136q0 5 3 8m6-8q2 4 1 10m9-10q0 5-3 7"/>
+<path fill="none" stroke-width=".85" d="M197 136l1-9 5 5m30 0 5-5 1 10M196 153q-9-4-16-3m16 6-13 3m56-6q10-5 16-4m-16 7 13 2"/>
+</g>
+<rect x="197" y="167" width="39" height="8" rx="4" fill="#397b73"/>
+</g>
+<use href="#flower" x="43" y="190"/><use href="#flower" x="68" y="211"/><use href="#flower" x="370" y="195"/><use href="#flower" x="411" y="182"/><use href="#flower" x="344" y="216"/>
+<g class="butterfly" stroke="#763d38" stroke-width=".95" stroke-linecap="round">
+<g class="wings">
+<g id="wing">
+<path fill="#ff977f" d="M0 0C-6-19-22-14-11-1Q-17 11-6 8Q-2 7 0 0Z"/>
+<path fill="#ffe6aa" stroke="none" d="M-2 0Q-13-9-10-4L-4 1Q-11 1-9 5Q-6 7-2 0"/>
+</g>
+<use href="#wing" transform="scale(-1 1)"/>
+</g>
+<path fill="none" d="M-4-9Q0-7 0-3Q0-7 4-9"/>
+<ellipse rx="1.3" ry="5" fill="#763d38"/>
+</g>
+</svg>
+<section aria-live="polite" aria-atomic="true"><small></small><h2></h2><p></p></section>
+</article>
+<div class="actions"><button id="next">换一件</button><button id="done">我试过了</button></div>
+<footer>随时可以停下来，走到哪里都算数。</footer>
+</main>
+<script>
+const ideas=[
+[
+['看看窗外的天空','找一找，今天的天空是什么颜色？'],
+['听一听窗外','在舒服的位置，听一种从外面传来的声音。'],
+['找一小块光','看看光落在地板上，还是墙上。'],
+['给鞋子找个位置','把想穿的鞋放在门边，留给下次出门。'],
+['望向远处','从窗边找一个远远的轮廓，看看它像什么。']
+],[
+['去门口听听风','带上钥匙，打开门，听一会儿外面的声音。'],
+['迈出门外一步','带好钥匙，在门外站一会儿就可以回来。'],
+['看看门外的颜色','打开门，找一样你喜欢的颜色。'],
+['感受一下空气','打开门，感受脸颊上有没有一丝凉意。'],
+['看看门口的光','打开门，看看门里和门外哪边更亮。'],
+['找一个小小的圆','从门口望出去，找找圆形的东西。']
+],[
+['去附近找一片叶子','看看它的边缘是光滑的，还是有小锯齿。'],
+['出门找一抹蓝色','也许是天空、一扇窗，或一辆自行车。'],
+['走到熟悉的转角','在转角停一下，想回家就原路返回。'],
+['去楼下听一首小曲','听听鸟鸣、脚步和树叶声，哪种最清楚？'],
+['去看看最近的一棵树','站在树旁，抬头看看枝条往哪里伸。'],
+['出门找一处影子','看看它像什么，给它起个小名。'],
+['去附近找一张长椅','想坐就坐一会儿，路过也可以。']
+]]
+const $=s=>document.querySelector(s), tabs=[...document.querySelectorAll('nav button')]
+let level=1,last=[-1,-1,-1],paused=false
+const notes=[
+ '随时可以停下来，走到哪里都算数。',
+ '慢慢来，小猫也会在路上看好久的蝴蝶。',
+ '今天的步子，可以小到只有你知道。',
+ '哪怕只看了一眼天空，也算和今天打了招呼。',
+ '你可以按自己的节奏，和世界见面。',
+ '有些日子，光是照顾好自己就很了不起。',
+ '愿你今天遇见一小片喜欢的颜色。',
+ '不用追上谁，走自己的小路就好。',
+ '累了就歇一会儿，小路会等你。',
+ '你可以随时改变主意，也可以随时回家。',
+ '今天留一点温柔，给自己。',
+ '花有自己的花期，你也有自己的时间。'
+]
+function show(tag,title,detail){
+ const footer=$('footer')
+ const choices=notes.filter(note=>note!==footer.textContent)
+ footer.textContent=choices[Math.floor(Math.random()*choices.length)]
+ $('small').textContent=tag
+ $('h2').textContent=title
+ $('p').textContent=detail
+}
+function draw(i){
+ level=i
+ paused=false
+ tabs.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+ const pool=ideas[i]
+ let n=Math.floor(Math.random()*(pool.length-(last[i]>=0?1:0)))
+ if(last[i]>=0 && n>=last[i]) n++
+ last[i]=n
+ show(tabs[i].textContent+' · '+['约 1 分钟','约 1 分钟','约 5 分钟'][i],...pool[n])
+ $('#next').textContent='换一件'
+ $('#done').hidden=$('#rest').hidden=false
+}
+function finish(tried){
+ paused=true
+ show('小猫说',tried?'伸个爪，击个掌！':'那就一起窝一会儿吧',tried?'哪怕只试了一小下，也算数哦。':'我把小毯子铺好了，给你留了一半。')
+ $('#next').textContent='再抽一个'
+ $('#done').hidden=$('#rest').hidden=true
+ $('#next').focus()
+}
+tabs.forEach((b,i)=>b.onclick=()=>{if(paused||level!==i)draw(i)})
+$('#next').onclick=()=>draw(level)
+$('#done').onclick=()=>finish(true)
+$('#rest').onclick=()=>finish(false)
+draw(level)
+</script>
+</html>
